@@ -23,10 +23,33 @@ html {
 }
 
 body {
+    padding-inline: 1%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: var(--dark);
     background-color: #fff;
+}
+
+/* Italian-colour borders stay visible without blocking links or scrolling. */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 1%;
+    z-index: 1001;
+    pointer-events: none;
+}
+
+body::before {
+    left: 0;
+    background: var(--primary-green);
+}
+
+body::after {
+    right: 0;
+    background: var(--primary-red);
 }
 
 /* ===========================
@@ -117,15 +140,7 @@ body {
    =========================== */
 
 .hero {
-    height: 100vh;
-    background: linear-gradient(
-        rgba(230, 57, 70, 0.7),
-        rgba(45, 106, 79, 0.7)
-    ),
-    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="pizza" x="0" y="0" width="200" height="200" patternUnits="userSpaceOnUse"><circle cx="100" cy="100" r="80" fill="%23E63946" opacity="0.1"/></pattern></defs><rect width="1200" height="600" fill="%23FFF8F3"/><rect width="1200" height="600" fill="url(%23pizza)"/></svg>');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    min-height: 620px; height: 82vh; max-height: 900px; background: #39271d url("../images/pizza-margherita.jpg") center / cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -141,7 +156,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(0, 0, 0, 0.3);
+    background: linear-gradient(180deg, rgba(20, 12, 6, 0.45), rgba(20, 12, 6, 0.65));
     z-index: 1;
 }
 
@@ -197,27 +212,6 @@ body {
     background: var(--primary-green);
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(45, 106, 79, 0.4);
-}
-
-.btn-add {
-    background: var(--primary-red);
-    color: #fff;
-    padding: 8px 16px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: var(--transition);
-    font-weight: 500;
-    width: 100%;
-}
-
-.btn-add:hover {
-    background: var(--primary-green);
-    transform: scale(1.02);
-}
-
-.btn-add:active {
-    transform: scale(0.98);
 }
 
 /* ===========================
@@ -294,7 +288,8 @@ body {
 
 .menu-card-image {
     width: 100%;
-    height: 250px;
+    height: auto;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     transition: var(--transition);
 }
@@ -331,10 +326,6 @@ body {
     margin: 0 2rem 1.5rem;
     line-height: 1.5;
     flex: 1;
-}
-
-.menu-card .btn-add {
-    margin: 0 2rem 2rem;
 }
 
 /* ===========================
@@ -707,4 +698,32 @@ body {
         color: #000;
         border-bottom: 2px solid #000;
     }
+}
+
+.menu-order-note {
+    text-align: center;
+    margin: 0 auto 2rem;
+}
+
+.menu-order-note a {
+    color: var(--primary-green);
+    text-underline-offset: 3px;
+}
+
+.menu-photo-note {
+    margin: -1rem auto 2rem;
+    padding-inline: 1rem;
+    text-align: center;
+    color: #666;
+    font-size: 0.875rem;
+}
+
+.about-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 2rem;
 }

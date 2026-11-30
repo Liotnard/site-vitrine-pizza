@@ -110,32 +110,6 @@ menuTabBtns.forEach((btn) => {
 });
 
 // ===========================
-// Menu Interactions
-// ===========================
-
-const addToOrderButtons = document.querySelectorAll('.btn-add');
-
-addToOrderButtons.forEach((button) => {
-    button.addEventListener('click', function (e) {
-        const itemName = this.getAttribute('data-pizza') || this.getAttribute('data-item');
-        const originalText = this.textContent;
-
-        // Change button text
-        this.textContent = '✓ Added!';
-        this.style.background = 'var(--primary-green)';
-
-        // Reset after 2 seconds
-        setTimeout(() => {
-            this.textContent = originalText;
-            this.style.background = '';
-        }, 2000);
-
-        // Log for testing (in production, this would add to cart)
-        console.log(`Added ${itemName} to order`);
-    });
-});
-
-// ===========================
 // Smooth Scroll for Navigation
 // ===========================
 

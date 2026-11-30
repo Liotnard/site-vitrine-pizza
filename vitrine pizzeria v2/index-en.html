@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Authentic Italian pizzeria serving traditional wood-fired pizzas">
+    <meta name="keywords" content="pizza, Italian, restaurant, pizzeria">
+    <meta name="author" content="Pizzeria">
+    <title>Authentic Italian Pizzeria - Fresh Pizza Delivery</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">🍕 Pizzeria</div>
+                <ul class="nav-menu">
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#hours" class="nav-link">Hours</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="index.html" class="nav-link">🇫🇷 FR</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Authentic Italian Pizzeria</h1>
+            <p class="hero-tagline">Handcrafted pizzas made with love and tradition</p>
+            <div class="hero-cta">
+                <a href="tel:+33616171148" class="btn btn-primary">
+                    📞 Order by phone: +33 6 16 17 11 48
+                </a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Delicious dishes crafted with the finest ingredients</p>
+            
+            <p class="menu-order-note">Choose your dishes, then <a href="tel:+33616171148">call +33 6 16 17 11 48 to place your order</a>.</p>
+
+            <p class="menu-photo-note">Illustrative photos — presentation and toppings may vary.</p>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab-btn active" data-tab="pizzas">🍕 Pizzas</button>
+                <button class="menu-tab-btn" data-tab="antipasti">🥗 Antipasti</button>
+                <button class="menu-tab-btn" data-tab="drinks">🍷 Drinks</button>
+            </div>
+
+            <!-- Pizzas Tab -->
+            <div id="pizzas" class="menu-tab-content active">
+                <div class="menu-grid">
+                    <!-- Margherita Pizza -->
+                    <div class="menu-card">
+                        <img src="images/margherita.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Margherita</h3>
+                            <span class="menu-price">$14.99</span>
+                        </div>
+                        <p class="menu-description">Fresh mozzarella, basil, tomato sauce, and olive oil on our signature dough</p>
+                    </div>
+
+                    <!-- Pepperoni Pizza -->
+                    <div class="menu-card">
+                        <img src="images/pepperoni.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Pepperoni</h3>
+                            <span class="menu-price">$16.99</span>
+                        </div>
+                        <p class="menu-description">Generous helpings of crispy pepperoni and melted mozzarella cheese</p>
+                    </div>
+
+                    <!-- 4 Cheese Pizza -->
+                    <div class="menu-card">
+                        <img src="images/quattro-formaggi.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Quattro Formaggi</h3>
+                            <span class="menu-price">$17.99</span>
+                        </div>
+                        <p class="menu-description">A blend of mozzarella, parmesan, gorgonzola, and ricotta cheeses</p>
+                    </div>
+
+                    <!-- Vegetarian Pizza -->
+                    <div class="menu-card">
+                        <img src="images/vegetarienne.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Vegetariana</h3>
+                            <span class="menu-price">$15.99</span>
+                        </div>
+                        <p class="menu-description">Roasted vegetables, fresh basil, spinach, mushrooms, and mozzarella</p>
+                    </div>
+
+                    <!-- Carnivore Pizza -->
+                    <div class="menu-card">
+                        <img src="images/carnivore.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Carnivore</h3>
+                            <span class="menu-price">$18.99</span>
+                        </div>
+                        <p class="menu-description">Pepperoni, sausage, bacon, and ham on a bed of melted mozzarella</p>
+                    </div>
+
+                    <!-- Bianca Pizza -->
+                    <div class="menu-card">
+                        <img src="images/bianca.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Bianca</h3>
+                            <span class="menu-price">$16.99</span>
+                        </div>
+                        <p class="menu-description">Ricotta, mozzarella, garlic, herbs, and a drizzle of premium olive oil</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Antipasti Tab -->
+            <div id="antipasti" class="menu-tab-content">
+                <div class="menu-grid">
+                    <!-- Bruschetta -->
+                    <div class="menu-card">
+                        <img src="images/bruschetta.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Bruschetta</h3>
+                            <span class="menu-price">$8.99</span>
+                        </div>
+                        <p class="menu-description">Toasted bread with tomatoes, garlic, basil, and virgin olive oil</p>
+                    </div>
+
+                    <!-- Calamari Fritti -->
+                    <div class="menu-card">
+                        <img src="images/calamari.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Calamari Fritti</h3>
+                            <span class="menu-price">$12.99</span>
+                        </div>
+                        <p class="menu-description">Tender squid, lightly fried and served with marinara sauce</p>
+                    </div>
+
+                    <!-- Mozzarella Sticks -->
+                    <div class="menu-card">
+                        <img src="images/mozzarella.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Mozzarella Sticks</h3>
+                            <span class="menu-price">$9.99</span>
+                        </div>
+                        <p class="menu-description">Golden fried mozzarella served with marinara sauce</p>
+                    </div>
+
+                    <!-- Arancini -->
+                    <div class="menu-card">
+                        <img src="images/arancini.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Arancini</h3>
+                            <span class="menu-price">$10.99</span>
+                        </div>
+                        <p class="menu-description">Sicilian rice balls filled with ragù, peas, and mozzarella</p>
+                    </div>
+
+                    <!-- Caprese Salad -->
+                    <div class="menu-card">
+                        <img src="images/caprese.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Caprese Salad</h3>
+                            <span class="menu-price">$11.99</span>
+                        </div>
+                        <p class="menu-description">Fresh tomatoes, mozzarella, basil, and balsamic reduction</p>
+                    </div>
+
+                    <!-- Garlic Bread -->
+                    <div class="menu-card">
+                        <img src="images/pain-ail.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Garlic Bread</h3>
+                            <span class="menu-price">$6.99</span>
+                        </div>
+                        <p class="menu-description">Crispy bread topped with garlic butter and fresh parsley</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks Tab -->
+            <div id="drinks" class="menu-tab-content">
+                <div class="menu-grid">
+                    <!-- Espresso -->
+                    <div class="menu-card">
+                        <img src="images/espresso.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Espresso</h3>
+                            <span class="menu-price">$3.50</span>
+                        </div>
+                        <p class="menu-description">Classic Italian espresso shot, strong and bold</p>
+                    </div>
+
+                    <!-- Cappuccino -->
+                    <div class="menu-card">
+                        <img src="images/cappuccino.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Cappuccino</h3>
+                            <span class="menu-price">$4.50</span>
+                        </div>
+                        <p class="menu-description">Espresso with steamed milk and rich foam</p>
+                    </div>
+
+                    <!-- Pasta Fresca -->
+                    <div class="menu-card">
+                        <img src="images/jus-frais.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Pasta Fresca</h3>
+                            <span class="menu-price">$5.00</span>
+                        </div>
+                        <p class="menu-description">Fresh orange and lemon juice blend</p>
+                    </div>
+
+                    <!-- Italian Red Wine -->
+                    <div class="menu-card">
+                        <img src="images/vin-rouge.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Italian Red Wine</h3>
+                            <span class="menu-price">$8.50</span>
+                        </div>
+                        <p class="menu-description">Premium selection of Italian Barolos and Chianti</p>
+                    </div>
+
+                    <!-- Italian White Wine -->
+                    <div class="menu-card">
+                        <img src="images/vin-blanc.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">Italian White Wine</h3>
+                            <span class="menu-price">$7.50</span>
+                        </div>
+                        <p class="menu-description">Crisp whites from Pinot Grigio to Vermentino</p>
+                    </div>
+
+                    <!-- San Pellegrino -->
+                    <div class="menu-card">
+                        <img src="images/eau-petillante.jpg" alt="" class="menu-card-image" width="800" height="600" loading="lazy" decoding="async">
+                        <div class="menu-card-header">
+                            <h3 class="menu-title">San Pellegrino</h3>
+                            <span class="menu-price">$3.00</span>
+                        </div>
+                        <p class="menu-description">Sparkling Italian mineral water, various flavors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Our Pizzeria</h2>
+                    <p>
+                        Welcome to our family-owned Italian pizzeria. For over 20 years, we've been dedicated to bringing authentic Italian flavors to our community. Our passion is simple: creating the perfect pizza using traditional methods and the finest imported ingredients.
+                    </p>
+                    <p>
+                        Every pizza is handcrafted with love by our master pizzaiolos, who trained in the heart of Naples. We believe that great pizza isn't just food—it's a celebration of tradition, family, and quality. That's why we never compromise on ingredients and always use 100% natural, organic products.
+                    </p>
+                    <p>
+                        Thank you for choosing us. We look forward to sharing a slice of Italy with you!
+                    </p>
+                    <img src="images/four-pizza.jpg" alt="Pizza on a peel in front of a lit brick oven" class="about-photo" width="1000" height="667" loading="lazy" decoding="async">
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <span class="feature-icon">🌱</span>
+                        <h3>Fresh Ingredients</h3>
+                        <p>100% organic and locally sourced</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🔥</span>
+                        <h3>Traditional Recipe</h3>
+                        <p>Authentic Italian preparation</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">👨‍🍳</span>
+                        <h3>Expert Chefs</h3>
+                        <p>Trained pizzaiolos from Naples</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opening Hours Section -->
+    <section id="hours" class="hours-section">
+        <div class="container">
+            <h2 class="section-title">Opening Hours</h2>
+            <div class="hours-table-wrapper">
+                <table class="hours-table">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>11:00 AM - 10:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>11:00 AM - 10:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>11:00 AM - 10:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Thursday</td>
+                            <td>11:00 AM - 11:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>11:00 AM - 11:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>12:00 PM - 11:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>12:00 PM - 10:00 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section">
+        <div class="container">
+            <h2 class="section-title">Find Us</h2>
+            <div class="location-content">
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.95592!3d-37.80787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11e59d%3A0xf0100b6f7c0b0!2sItaly!5e0!3m2!1sen!2sus!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="location-info">
+                    <h3>Our Address</h3>
+                    <p>123 Italian Street<br>New York, NY 10001</p>
+                    <h3>Contact</h3>
+                    <p>
+                        <strong>Phone:</strong> <a href="tel:+33616171148">+33 6 16 17 11 48</a>
+                    </p>
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:info@pizzeria.com">info@pizzeria.com</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">Have a question? We'd love to hear from you</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Your Name"
+                        required
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Your Email"
+                        required
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="Your Phone (optional)"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        placeholder="Your Message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-note" id="formNote"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Authentic Italian Pizzeria. All rights reserved.</p>
+            <p>Made with 🍕 and ❤️</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
